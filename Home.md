@@ -6,6 +6,8 @@ Detection runs entirely on your PC. Nothing about your screen or gameplay leaves
 
 ![The Tript library](images/library-all.png)
 
+Tript runs on Windows 10 or later and on Linux. On Linux, see [Linux](Linux) for what's different.
+
 **Supported games:** Overwatch (alpha). Other games can still be recorded as custom games, but they get no automatic bookmarks or highlights.
 
 ## Start here
@@ -25,6 +27,7 @@ Detection runs entirely on your PC. Nothing about your screen or gameplay leaves
 - [Audio Tracks](Audio-Tracks)
 - [Trash and Storage](Trash-and-Storage)
 - [Tray, Startup and Updates](Tray-Startup-and-Updates)
+- [Linux](Linux)
 - [Troubleshooting](Troubleshooting)
 
 Found a bug or have a question? [Join the Discord](https://discord.gg/G4DR3Meumn).

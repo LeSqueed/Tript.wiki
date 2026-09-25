@@ -24,6 +24,8 @@ To add a game yourself:
 
 ![Adding a custom game](images/custom-game-editor.png)
 
+> **On Linux.** Tript also notices games from Steam, Heroic and Lutris, and any game running fullscreen in an X11 or XWayland window. The executable can be a Linux program, or the game's `.exe` inside its Proton or Wine prefix. See [Linux](Linux#games-tript-finds).
+
 The path has to be the program that actually runs the game, not a launcher. For many Unreal Engine games that's the long `...-Win64-Shipping.exe` file deep inside the install folder. But ideally Tript will detect the game without any manual actions.
 
 ## Customize for this game
@@ -40,6 +42,8 @@ Each game has a **Customize for this game** section that overrides your global s
 | **Before (s)**, **After (s)** | Different highlight lead-up and run-out for this game |
 
 **Reset overrides** puts a game back on your global settings.
+
+> **On Linux.** Game capture needs obs-vkcapture. Without it, Tript records the screen. See [Linux](Linux#recording-the-game-only).
 
 ## Requesting support for a game
 

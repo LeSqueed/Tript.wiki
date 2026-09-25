@@ -28,7 +28,7 @@ The trash empties itself after **1 day** by default. Change it in **Settings > S
 
 ## Where your files are
 
-Everything is under one folder, `Videos\Tript` by default. You can change it in **Settings > Storage > Recording folder**.
+Everything is under one folder, `Videos\Tript` by default (`~/Videos/Tript` on Linux). You can change it in **Settings > Storage > Recording folder**.
 
 ```
 Videos\Tript\

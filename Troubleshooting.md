@@ -4,6 +4,7 @@
 
 - Check that **Settings > Games > Automatically record recognized games when they launch** is on, and that the game doesn't have **Auto-record on launch** set to *Never* under *Customize for this game*.
 - If it's not a supported game, add it as a [custom game](Games#adding-a-custom-game). Automatic game detection has only been tested with Steam so far.
+- On Linux, games running as native Wayland windows outside Steam, Heroic and Lutris can't be noticed. Add them as a custom game. See [Linux](Linux#games-tript-finds).
 
 ### The Record button is greyed out
 
@@ -12,6 +13,8 @@
 ### My recording is black
 
 Another app, usually OBS, may be capturing the same game. See the **Streamer** page in Tript: it explains the clash and how to share the game picture with OBS instead.
+
+> **On Linux.** There is no Streamer page. Check that you answered your desktop's screen-share prompt, or pick the screen again with **Settings > Capture > Choose a different screen**.
 
 ### No bookmarks or highlights appeared
 
@@ -25,6 +28,11 @@ Another app, usually OBS, may be capturing the same game. See the **Streamer** p
 - If Tript said it *could not register* the hotkey, another program already uses it. Pick another combination in **Settings > Hotkeys**.
 - The bookmark hotkey only works while recording, and not in *Replay buffer only* mode.
 - The Quick clip hotkey needs a replay buffer mode.
+- On Linux, hotkeys depend on your desktop. See [Linux](Linux#hotkeys).
+
+### Tript doesn't start on Linux
+
+Tript shows a message naming what's missing, usually OBS Studio, WebKitGTK or a GStreamer plugin. Install it from your distribution; the packages are listed on [Linux](Linux#install).
 
 ### Player keys don't do anything
 
@@ -40,4 +48,4 @@ The window lost contact with Tript's background process. Close the window and op
 
 ### Getting help
 
-Open **Settings > General > Diagnostics > Open log folder** and include the latest log when you report a problem on the [Discord](https://discord.gg/G4DR3Meumn). Say which game you were playing, your graphics card, and what you expected to happen.
+Open **Settings > General > Diagnostics > Open log folder** (on Linux, `~/.local/state/Tript/logs`) and include the latest log when you report a problem on the [Discord](https://discord.gg/G4DR3Meumn). Say which game you were playing, your graphics card, and what you expected to happen.

@@ -8,6 +8,8 @@
 
 You need Windows 10 or later. Everything Tript needs, including its recording engine, is in the download. There is nothing else to install.
 
+> **On Linux.** Download the Linux file instead, run `install.sh`, and install a few packages from your distribution. [Linux](Linux) walks through it.
+
 ## First launch
 
 Tript opens on the **Library**, which is empty until you record something.
@@ -26,6 +28,9 @@ The top bar shows a red dot, the time recorded so far and a **Stop** button.
 
 You can keep Tript hidden while you play. It keeps recording from the tray (see [Tray, Startup and Updates](Tray-Startup-and-Updates)). To act without leaving the game, use the global hotkeys:
 
+> **On Linux.** There is no tray, so keep the window open or minimized. How the hotkeys behave depends on your desktop; see [Linux](Linux#hotkeys).
+
+
 | Hotkey | What it does |
 |---|---|
 | `Ctrl+F9` | Start or stop recording |
@@ -38,7 +43,7 @@ You can change these in **Settings > Hotkeys**. See [Keyboard Shortcuts](Keyboar
 
 Your recording appears at the top of the Library under **Recent sessions**. Open it to watch, then use **Review highlights** to go through the moments Tript picked out. [Reviewing Highlights](Reviewing-Highlights) walks through it.
 
-By default, recordings are saved to `Videos\Tript`. You can change this in **Settings > Storage**.
+By default, recordings are saved to `Videos\Tript` (`~/Videos/Tript` on Linux). You can change this in **Settings > Storage**.
 
 ## Related
 

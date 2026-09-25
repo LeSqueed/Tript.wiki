@@ -1,5 +1,7 @@
 # Tray, Startup and Updates
 
+> **On Linux.** The tray icon, hiding to the tray and **Start with Windows** are Windows-only. Notifications use your desktop's own, and updates are announced with a link rather than installed. See [Linux](Linux#whats-different-from-windows).
+
 ## The tray icon
 
 Tript lives in the Windows notification area (the icons next to the clock). It keeps running there when its window is closed or hidden, so it can still record your games.

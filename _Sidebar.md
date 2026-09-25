@@ -4,6 +4,7 @@
 - [Getting Started](Getting-Started)
 - [Sessions, Clips and Highlights](Sessions-Clips-and-Highlights)
 - [Recording Modes](Recording-Modes-and-the-Replay-Buffer)
+- [Linux](Linux)
 
 **Watching and editing**
 - [Reviewing Highlights](Reviewing-Highlights)

@@ -22,6 +22,8 @@ Change them in **Settings > Hotkeys**:
 
 If Tript says it *could not register* a hotkey, another program already uses that combination. Pick a different one.
 
+> **On Linux.** On KDE Plasma and GNOME 48 or newer, your desktop assigns the keys and **Change shortcuts…** opens its settings. On sway, hotkeys only work while an X11 or XWayland window has focus. `Win` is the Super key. See [Linux](Linux#hotkeys).
+
 > **Two things called Quick clip.** The `Ctrl+F7` hotkey saves the last few seconds while you play. The **Quick clip (`M`)** button in the player marks 10 seconds around where you are in a recording you're watching.
 
 ## In the player

@@ -13,7 +13,7 @@ Click any card in the Library to open it in the player.
 7. **Clip tools**: add a bookmark, and mark clips (see below).
 8. **Side panel**: the [playlist](Playlists) and the list of [bookmarks](Bookmarks).
 
-The pencil next to the title renames the video. The folder button shows the file in Explorer.
+The pencil next to the title renames the video. The folder button shows the file in Explorer (on Linux, it opens the file's folder in your file manager).
 
 ## Making a clip
 
@@ -63,6 +63,8 @@ New clips appear in the Library under **Clips**, and in the session's playlist.
 ## HDR recordings
 
 If you record in HDR, clips keep the HDR picture. HDR video can look washed out on some phones, sites and players. To make SDR versions for sharing, turn on **Convert HDR clips to SDR** in **Settings > General**. New clips from HDR footage are then converted, and HDR clips and highlights get a **Create SDR version** button in the player. The HDR original is always kept.
+
+> **On Linux.** A recording of a desktop in HDR mode is labelled HDR once it stops. It is 8-bit, so smooth gradients may band. See [Linux](Linux#hdr).
 
 ## Related
 
