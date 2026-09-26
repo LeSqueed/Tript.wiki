@@ -39,7 +39,9 @@ By default Tript records the whole screen, including notifications and anything 
 2. In Steam, open the game's **Properties** and set its **Launch options** to `obs-gamecapture %command%`.
 3. Restart Tript and the game.
 
-If obs-vkcapture isn't installed, Tript records the screen even when **Game window** is chosen as the capture method.
+If the game already starts through your own script or gamescope, put `obs-gamecapture` in front of it, as in `obs-gamecapture ~/.local/bin/my-launcher.sh %command%`. Tript picks out the game itself.
+
+Tript waits up to two minutes for a game started this way to show its first frame. A game started without `obs-gamecapture` is recorded from the screen straight away. If obs-vkcapture isn't installed, Tript records the screen even when **Game window** is chosen as the capture method.
 
 ## Games Tript finds
 
@@ -59,7 +61,9 @@ If none of these apply, **Settings > Hotkeys** says hotkeys aren't available.
 
 ## HDR
 
-If your desktop is in HDR mode, recordings are labelled HDR when they stop, so they play back with the right brightness and colours. They are 8-bit, so smooth gradients may show some banding. Recording in 10-bit HDR isn't possible on Linux yet.
+A game captured through obs-vkcapture (see [Recording the game only](#recording-the-game-only)) that runs in HDR itself is recorded in 10-bit HDR.
+
+When Tript records the screen and your desktop is in HDR mode, recordings are labelled HDR when they stop, so they play back with the right brightness and colours. They are 8-bit, so smooth gradients may show some banding.
 
 ## Where things are
 

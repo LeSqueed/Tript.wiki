@@ -64,7 +64,7 @@ New clips appear in the Library under **Clips**, and in the session's playlist.
 
 If you record in HDR, clips keep the HDR picture. HDR video can look washed out on some phones, sites and players. To make SDR versions for sharing, turn on **Convert HDR clips to SDR** in **Settings > General**. New clips from HDR footage are then converted, and HDR clips and highlights get a **Create SDR version** button in the player. The HDR original is always kept.
 
-> **On Linux.** A recording of a desktop in HDR mode is labelled HDR once it stops. It is 8-bit, so smooth gradients may band. See [Linux](Linux#hdr).
+> **On Linux.** A game captured through obs-vkcapture is recorded in 10-bit HDR. A screen recording of a desktop in HDR mode is labelled HDR once it stops, but is 8-bit, so smooth gradients may band. See [Linux](Linux#hdr).
 
 ## Related
 
