@@ -47,7 +47,7 @@ Each game has a **Customize for this game** section that overrides your global s
 
 ## Requesting support for a game
 
-When Tript sees a game it has no detection model for, the Games page lists it under **Unsupported games** with a **Request this game** button. Requests help decide which game gets support next. More votes does not always guarantee it will be the first to support however.
+Every game in the list shows whether it's supported. A supported game has a **Supported** tag, and Tript downloads and updates its detection model by itself. If a download fails, a **Download model** button lets you try again. A game with no detection model yet has a **Request this game** button instead. Requests help decide which game gets support next. More votes does not always guarantee it will be the first to support however.
 
 A request sends some information about your install, such as an install ID and your IP address. It's used to stop people spamming the server, not to identify users.
 
