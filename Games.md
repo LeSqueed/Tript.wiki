@@ -2,7 +2,7 @@
 
 ## Supported games and other games
 
-A **supported game** comes with a detection model. Tript recognises it when it starts, records it, and bookmarks and clips your moments automatically.
+A **supported game** comes with a detection model. Tript recognises it when it starts, records it, and bookmarks and clips your moments automatically. [Supported Games](Supported-Games) lists them.
 
 Any other game can be added as a **custom game**. Tript will recognise it and record it, but it can't detect events in it, so you get full recordings, your own bookmarks and clips, but no automatic bookmarks or highlights.
 

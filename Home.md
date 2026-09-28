@@ -8,7 +8,7 @@ Detection runs entirely on your PC. Nothing about your screen or gameplay leaves
 
 Tript runs on Windows 10 or later and on Linux. On Linux, see [Linux](Linux) for what's different.
 
-**Supported games:** Overwatch (alpha). Other games can still be recorded as custom games, but they get no automatic bookmarks or highlights.
+**Supported games:** Overwatch (beta) and WARDOGS (beta). See [Supported Games](Supported-Games) for what Tript detects in each. Other games can still be recorded as custom games, but they get no automatic bookmarks or highlights.
 
 ## Start here
 

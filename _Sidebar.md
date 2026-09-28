@@ -15,6 +15,7 @@
 
 **Setup**
 - [Games](Games)
+- [Supported Games](Supported-Games)
 - [Audio Tracks](Audio-Tracks)
 - [Trash and Storage](Trash-and-Storage)
 - [Tray, Startup and Updates](Tray-Startup-and-Updates)
